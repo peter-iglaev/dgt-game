@@ -13,7 +13,7 @@ Format: `- [x] item — commit/notes`. Newest log entries at the top of the Log.
 - [x] P3 Game core: road, lanes, swipe/brake, answer gates, rush, fuel, score/combo, review screen
 - [~] P4 Live rules: radar (Annex IV), STOP, lights, pedestrians, points — first version in `src/game/Game.ts`; needs playtesting
 - [ ] P5 Stages + Boss exam
-- [ ] P6 Vercel deploy + Supabase auth/sync
+- [~] P6 Vercel deploy ✓ https://dgt-rush.vercel.app (project `dgt-rush`, team peter-iglaevs-projects, auto-deploys from `main`). TODO: Supabase auth/sync
 - [ ] P7 Content: all 13 topics, ≥ 400 verified questions
 - [ ] P8 Independent fact-check, sound/juice, polish, PWA
 
@@ -34,6 +34,8 @@ Snapshot 2026-12-10 (from Pi Pocket tracker of DentroTest "Mi progreso", stats o
 Content priority: Signs → Vehicle types → Use of roads → Speed → Maneuvers → Maintenance → rest.
 
 ## Log
+
+- 2026-12-11 — Deployed to Vercel: https://dgt-rush.vercel.app (production = main). Next: owner playtest, independent fact-check of draft questions, more content, Supabase sync.
 
 - 2026-12-11 — First playable DGT Rush: canvas game (src/game), 3 stages, boss exam, results review. Official sign images extracted from BOE-A-2025-12199. Annex IV speed sanctions unit-tested.
 
