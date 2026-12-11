@@ -1,0 +1,15 @@
+[
+  { "id": "signs", "name": "Signs, markings and lights", "ru": "Знаки, разметка, светофоры", "priority": 1 },
+  { "id": "vehicle", "name": "Vehicles, maintenance and loads", "ru": "Транспортные средства, обслуживание, груз", "priority": 2 },
+  { "id": "maneuvers", "name": "Use of the road and maneuvers", "ru": "Положение на дороге и манёвры", "priority": 3 },
+  { "id": "speed", "name": "Speed and safe distances", "ru": "Скорость и дистанция", "priority": 4 },
+  { "id": "priority", "name": "Priority and junctions", "ru": "Приоритет и перекрёстки", "priority": 5 },
+  { "id": "parking", "name": "Stopping and parking", "ru": "Остановка и стоянка", "priority": 6 },
+  { "id": "lights", "name": "Vehicle lights and warnings", "ru": "Фары, сигналы, V-16", "priority": 7 },
+  { "id": "motorways", "name": "Motorways and dual carriageways", "ru": "Автомагистрали", "priority": 8 },
+  { "id": "alcohol", "name": "Alcohol, drugs and fatigue", "ru": "Алкоголь, наркотики, усталость", "priority": 9 },
+  { "id": "licence", "name": "Licence, points and documents", "ru": "Права, баллы, документы", "priority": 10 },
+  { "id": "vulnerable", "name": "Pedestrians, cyclists and scooters", "ru": "Пешеходы, велосипеды, самокаты", "priority": 11 },
+  { "id": "accidents", "name": "Accidents, first aid and weather", "ru": "ДТП, первая помощь, погода", "priority": 12 },
+  { "id": "eco", "name": "Eco-driving and environment", "ru": "Экономичное вождение и экология", "priority": 13 }
+]

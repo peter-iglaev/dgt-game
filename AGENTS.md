@@ -24,7 +24,7 @@ Keep the repo always resumable.
   DentroTest, Practicatest, Todotest, books, etc.
 - Every question cites its legal source (`RGC art. 48`, `RGCond art. 4` …).
 - Numbers (speeds, distances, alcohol, ages, points, deadlines) must match
-  `content/FACTS.md`; add a fact there first, with the source and the date checked.
+  `content/facts.json`; add a fact there first, with the source and the date checked.
 - Rules that are proposed but not in force are not taught.
 - New questions start as `"status": "draft"`; only a separate verification pass
   sets `"verified"`. Exam Simulator uses verified questions only.

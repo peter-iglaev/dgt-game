@@ -6,20 +6,36 @@ Format: `- [x] item — commit/notes`. Newest log entries at the top of the Log.
 ## Status
 
 - [x] P0 Plan, PROGRESS, AGENTS handoff rules
-- [ ] P1 App skeleton (Vite + React + TS), layout shell, mobile overflow test
-- [ ] P2 Content schema + validator + `content/FACTS.md`
-- [ ] P3 Learning engine (SRS) + Daily Drive + Exam Simulator + Mistakes
-- [ ] P4 Sign Sprint + SVG sign library
-- [ ] P5 Who Goes First
-- [ ] P6 Supabase auth + sync
+- [x] P0b Game concept "DGT Rush" approved by owner (2026-12-11) — see PLAN.md §2
+- [x] Legal sources downloaded to `sources/` (BOE consolidated texts + 2025 sign catalogue)
+- [ ] P1 App skeleton: menus, storage, SRS engine, mobile test harness
+- [ ] P2 Content: schema + validator + facts.json + official sign images + first questions
+- [ ] P3 Game core: road, lanes, swipe/brake, answer gates, fuel, score/combo, review
+- [ ] P4 Live rules: speed/radar, STOP, lights, pedestrians, licence points
+- [ ] P5 Stages + Boss exam
+- [ ] P6 Vercel deploy + Supabase auth/sync
 - [ ] P7 Content: all 13 topics, ≥ 400 verified questions
-- [ ] P8 Independent fact-check, PWA, Vercel production
+- [ ] P8 Independent fact-check, sound/juice, polish, PWA
 
 ## Weak topics (from DentroTest, to seed priorities)
 
-_Not read yet._
+Snapshot 2026-12-10 (from Pi Pocket tracker of DentroTest "Mi progreso", stats only):
+9/200 tests, 2 passed, avg 6.7 errors, 96 in review, signs studied 0/457.
+
+| DentroTest topic | Error rate | Our topic |
+|---|---|---|
+| Types of Vehicles | 32% | 10 Vehicle (definitions, categories) |
+| Use of Public Roads | 24% | 4 Lanes / positioning, 7 Motorways |
+| Speed | 20% | 3 Speed and distances |
+| Maneuvers | 20% | 4 Overtaking, turning, reversing |
+| Car Maintenance | n/a (9 in review) | 10 Vehicle (maintenance, ITV, tyres) |
+| Signs | never studied | 1 Signs |
+
+Content priority: Signs → Vehicle types → Use of roads → Speed → Maneuvers → Maintenance → rest.
 
 ## Log
+
+- 2026-12-11 — Owner rejected a plain quiz; approved arcade concept "DGT Rush" (lanes = answers, licence points = lives). Downloaded BOE sources; RGC/LSV/RGV consolidated to 26 Jun 2026.
 
 - 2026-12-11 — P0: plan written. Decisions: EN questions + RU hint, Vercel + Supabase sync,
   start from DentroTest weak topics, original questions grounded in RGC/LSV/RGCond.

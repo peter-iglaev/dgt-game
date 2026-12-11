@@ -28,30 +28,59 @@ A mobile-first web game that helps one learner (Peter) pass the Spanish DGT
 - Each question stores its source (law + article) and a `status`:
   `draft` → `verified` (checked against the article text by a second pass).
   Only `verified` questions appear in Exam Simulator.
-- Rule changes are tracked in `content/FACTS.md` with date checked. Proposals
+- Rule changes are tracked in `content/facts.json` with date checked. Proposals
   that are **not in force** (e.g. the 0.2 g/l alcohol limit, as of 2026-12) are
   never taught as rules.
 
-## 2. Game design
+## 2. Game design — "DGT Rush" (approved 2026-12-11)
 
-Short sessions (3–5 min), one-thumb play, instant feedback.
+Not a quiz: a portrait, one-thumb **arcade driving game**. Exam knowledge is the
+way you survive the road.
 
-| Mode | What it trains | Mechanic |
-|---|---|---|
-| **Daily Drive** (main loop) | Everything | 10 cards: due reviews first, then new cards from the weakest topic. XP, daily streak, level |
-| **Sign Sprint** | Traffic signs (biggest gap: 0/457 in DentroTest) | 60 s timer, sign drawn in SVG, pick meaning out of 3; combo multiplier |
-| **Who Goes First** | Priority at junctions, roundabouts, narrow roads | SVG junction scene, tap vehicles in the order they pass |
-| **Numbers Game** | Speed limits, distances, alcohol, ages, deadlines, points | Pick the right number; mistakes go to review |
-| **Exam Simulator** | Exam readiness | 30 verified questions, 30 min, ≤3 errors = APTO, review screen at the end |
-| **Mistakes** | Weak spots | Only cards answered wrong, until answered right twice in a row |
+**Controls.** Swipe left/right = change lane (3 lanes). Hold anywhere = brake.
+Release = car accelerates back to the cruising speed of the current road.
 
-Learning engine: per-card spaced repetition (Leitner boxes 0–5, intervals
-0d/1d/3d/7d/16d/35d), per-topic mastery %, and a **readiness score** =
-estimated probability of ≤3 errors in a random 30-question exam.
+**Answer gates (core loop).** A question banner slides in at the top: question +
+options A/B/C. Ahead, the road shows three gates over the three lanes, labelled
+A/B/C (short options are printed on the gate itself). Drive through the right
+lane before the gate. The game slows time while the banner is up, in proportion
+to text length, so reading is possible. Right = fuel can + score + combo.
+Wrong = crash into cones: car spins, speed drops, combo resets, mistake logged.
+
+**Fuel.** The tank drains slowly; only correct answers refill it. Empty tank =
+run over. This makes every answer matter without inventing fake rules.
+
+**Licence points = lives.** You start with **8 points** (novice, LSV art. 63.2).
+Breaking a road rule while driving costs exactly the real points (LSV Annex II
+and IV): radar over the limit (2/4/6 by Annex IV table), running a STOP or red
+light (4), not giving way to a pedestrian (4). 0 points = licence withdrawn,
+run over. Each violation pops a short "why" card after the run.
+
+**Road events (rules enforced live).** Roadside signs drawn from the official
+2025 catalogue images: speed limits (R-301) with fixed radars, STOP (R-2) at
+junctions, traffic lights, pedestrian crossings (P-20a / S-13) with people,
+roundabouts later.
+
+**Stages = road types** (each changes limits, events and question topics):
+City (50/30/20, lights, crossings, STOP) → Carretera (90, bends, overtaking) →
+Autovía (120, lanes) → Mountain pass (snow, chains) → Night & fog (lights, V-16).
+
+**Boss: DGT Exam.** 30 gates in a row with verified questions only, max 3
+errors, no fuel, 30-minute cap. Result APTO / NO APTO.
+
+**After every run:** review of each wrong gate and each violation: explanation
+(EN), Russian hint, law article. Spaced repetition (Leitner) picks which
+questions come back as gates; weak topics first (DentroTest seed).
+
+**Score.** distance × speed factor + answer bonus × combo. Personal best,
+daily streak, XP levels.
 
 ## 3. Tech
 
-- Vite + React + TypeScript, plain CSS (no UI framework), PWA (manifest + service worker)
+- Vite + React + TypeScript for menus/review; the game itself is a full-screen `<canvas>`
+  (fixed-timestep loop, DPR-aware) in `src/game/`, so nothing in the layout can shift
+- Sign sprites = official images extracted from the BOE 2025 catalogue PDF (`public/signs/`)
+- PWA (manifest + service worker)
 - Content as JSON in `content/`, validated by `npm run validate` (schema + duplicate
   IDs + 3 options + exactly one answer + source present + RU hint present)
 - Signs and junction scenes drawn as inline SVG components (no copied images)
@@ -82,11 +111,11 @@ estimated probability of ≤3 errors in a random 30-question exam.
 ## 5. Phases (status lives in PROGRESS.md)
 
 - **P0** Plan, repo docs, handoff rules
-- **P1** App skeleton: routing, layout shell, mobile test harness, deploy preview
-- **P2** Content pipeline: schema, validator, FACTS.md, first topic set
-- **P3** Game modes: Daily Drive + engine, Exam Simulator, Mistakes
-- **P4** Sign Sprint with SVG sign library
-- **P5** Who Goes First (junction scenes)
-- **P6** Supabase auth + sync
+- **P1** App skeleton: menus, storage, SRS engine, mobile test harness
+- **P2** Content pipeline: schema, validator, `content/facts.json`, official sign images, first questions (weak topics)
+- **P3** Game core: canvas road, lanes, swipe/brake, answer gates, fuel, score/combo, run end + review
+- **P4** Live rules: speed signs + radar (Annex IV), STOP, traffic lights, pedestrian crossings, points
+- **P5** Stages (city → carretera → autovía → mountain → night) + Boss exam
+- **P6** Deploy to Vercel + Supabase auth/sync
 - **P7** Content expansion to all topics (target ≥ 400 verified questions)
-- **P8** Independent fact-check pass, polish, PWA install, Vercel production
+- **P8** Independent fact-check pass, sound/juice, polish, PWA install
