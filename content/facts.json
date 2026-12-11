@@ -1,0 +1,319 @@
+[
+  {
+    "id": "speed.car.motorway",
+    "text": "Max speed for cars, motorcycles, car-derived vans, adaptable mixed vehicles, pick-ups and motorhomes ≤ 3,500 kg on autopista/autovía",
+    "value": "120 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.car.conventional",
+    "text": "Max speed for the same group on conventional roads",
+    "value": "90 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.car.conventional.separated",
+    "text": "Road owner may set 100 km/h for cars, motorcycles and motorhomes ≤3,500 kg on conventional roads with physical separation of directions",
+    "value": "100 km/h (if signed)",
+    "source": "RGC art. 48.1.a.1º",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.truck.motorway",
+    "text": "Max speed for lorries, tractor units, vans (furgonetas), motorhomes > 3,500 kg, articulated vehicles and vehicles towing a trailer on autopista/autovía",
+    "value": "90 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.truck.conventional",
+    "text": "Max speed for that group on conventional roads",
+    "value": "80 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.bus.motorway",
+    "text": "Max speed for buses on autopista/autovía",
+    "value": "100 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.bus.conventional",
+    "text": "Max speed for buses on conventional roads",
+    "value": "90 km/h",
+    "source": "RGC art. 48.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.unpaved",
+    "text": "Max speed on unpaved roads",
+    "value": "30 km/h",
+    "source": "RGC art. 48.1.f",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.moped.interurban",
+    "text": "Max speed for cycles, mopeds and light quadricycles outside built-up areas",
+    "value": "45 km/h",
+    "source": "RGC art. 48.1.e",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.min.motorway",
+    "text": "Minimum speed for motor vehicles on autopista/autovía",
+    "value": "60 km/h",
+    "source": "RGC art. 49.1",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.min.other",
+    "text": "Minimum speed on other roads",
+    "value": "half of the generic limit for that vehicle and road",
+    "source": "RGC art. 49.1",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.urban.single-platform",
+    "text": "Generic urban limit on streets with one level for road and pavement (plataforma única)",
+    "value": "20 km/h",
+    "source": "RGC art. 50.1.a",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.urban.one-lane",
+    "text": "Generic urban limit on streets with one lane per direction",
+    "value": "30 km/h",
+    "source": "RGC art. 50.1.b",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.urban.two-lanes",
+    "text": "Generic urban limit on streets with two or more lanes per direction",
+    "value": "50 km/h",
+    "source": "RGC art. 50.1.c",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.travesia",
+    "text": "Generic limit in a travesía (road through a town)",
+    "value": "50 km/h",
+    "source": "RGC art. 50.5",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.urban.motorway",
+    "text": "Generic limit on autopistas/autovías inside a built-up area",
+    "value": "80 km/h",
+    "source": "RGC art. 50.6",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "speed.overtaking.no-extra",
+    "text": "The old rule allowing +20 km/h when overtaking (art. 51) is repealed: no extra speed is allowed when overtaking",
+    "value": "repealed",
+    "source": "RGC art. 51 (Derogado)",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "zone.s28",
+    "text": "Residential play zone S-28: max speed and pedestrian priority",
+    "value": "10 km/h",
+    "source": "RGC Annex I (RD 2025) S-28",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "zone.s47",
+    "text": "Coexistence zone S-47: max speed, pedestrians have priority",
+    "value": "20 km/h",
+    "source": "RGC Annex I (RD 2025) S-47",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "distance.heavy",
+    "text": "Minimum gap (to allow being overtaken) for vehicles > 3,500 kg or > 10 m long, outside built-up areas, on roads with one lane per direction where overtaking is allowed",
+    "value": "50 m",
+    "source": "RGC art. 54.2-3",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "alcohol.general",
+    "text": "General alcohol limit",
+    "value": "0.5 g/l blood or 0.25 mg/l exhaled air",
+    "source": "RGC art. 20",
+    "checked": "2026-12-11",
+    "note": "Proposal to lower to 0.2 g/l is NOT in force (checked 2026-12)."
+  },
+  {
+    "id": "alcohol.novice",
+    "text": "Alcohol limit during the first two years after getting the licence",
+    "value": "0.3 g/l blood or 0.15 mg/l exhaled air",
+    "source": "RGC art. 20",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "alcohol.professional",
+    "text": "Alcohol limit for goods vehicles > 3,500 kg, passenger vehicles > 9 seats, public service, school transport, dangerous goods, emergency services",
+    "value": "0.3 g/l blood or 0.15 mg/l exhaled air",
+    "source": "RGC art. 20",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.initial",
+    "text": "Initial licence points",
+    "value": "12",
+    "source": "LSV art. 63.1",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.novice",
+    "text": "Initial points for a licence held 3 years or less (unless already holding another licence that long) or after losing all points",
+    "value": "8",
+    "source": "LSV art. 63.2",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.max",
+    "text": "Maximum points with bonuses",
+    "value": "15",
+    "source": "LSV art. 63.4",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.stop-redlight",
+    "text": "Points lost for not respecting priority, STOP, give way or a red light",
+    "value": "4",
+    "source": "LSV Annex II.10",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.phone-hand",
+    "text": "Points lost for holding a mobile phone in the hand while driving",
+    "value": "6",
+    "source": "LSV Annex II.8",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.cyclist-gap",
+    "text": "Points lost for overtaking a cyclist endangering them or without leaving at least 1.5 m",
+    "value": "6 (gap 1.5 m)",
+    "source": "LSV Annex II.12",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.seatbelt",
+    "text": "Points lost for not using (or misusing) seat belt, child restraint or helmet",
+    "value": "4",
+    "source": "LSV Annex II.15",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.distance",
+    "text": "Points lost for not keeping the safety distance",
+    "value": "4",
+    "source": "LSV Annex II.14",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.reverse-motorway",
+    "text": "Points lost for reversing on autopistas and autovías",
+    "value": "4",
+    "source": "LSV Annex II.18",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.uturn",
+    "text": "Points lost for an illegal U-turn",
+    "value": "3",
+    "source": "LSV Annex II.19",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.headphones",
+    "text": "Points lost for driving with headphones/earphones connected to a sound device or using a navigator by hand",
+    "value": "3",
+    "source": "LSV Annex II.20",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "points.speed-table",
+    "text": "Speeding points by limit and measured speed (Annex IV): e.g. limit 50 → 71-80 km/h = 2 pts, 81-90 = 4, 91-100 = 6, >100 = 6 (very serious); limit 120 → 151-170 = 2, 171-180 = 4, 181-190 = 6, >190 = 6",
+    "value": "table",
+    "source": "LSV Annex IV",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.parada",
+    "text": "Stopping (parada): immobilising the vehicle for less than 2 minutes without the driver leaving it",
+    "value": "< 2 min, driver stays",
+    "source": "LSV Annex I.81",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.turismo",
+    "text": "Turismo: motor vehicle for carrying people, at least 4 wheels, max 8 seats besides the driver",
+    "value": "≤ 8 + driver",
+    "source": "LSV Annex I.15",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.autobus",
+    "text": "Bus/coach: more than 9 seats including the driver",
+    "value": "> 9 incl. driver",
+    "source": "LSV Annex I.16",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.camion-furgoneta",
+    "text": "Lorry (camión): goods vehicle whose cab is NOT integrated into the body; van (furgón/furgoneta): cab IS integrated; both max 9 seats incl. driver",
+    "value": "cab separate vs integrated",
+    "source": "LSV Annex I.18; RGV Annex II",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.mixto",
+    "text": "Adaptable mixed vehicle: carries goods and/or people, max 9 incl. driver; cargo space can be replaced by seats",
+    "value": "≤ 9 incl. driver",
+    "source": "LSV Annex I.19",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.derivado",
+    "text": "Car-derived vehicle (derivado de turismo): goods/service vehicle derived from a car, keeps its body and has only one row of seats",
+    "value": "one row of seats",
+    "source": "RGV Annex II (30)",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.pickup",
+    "text": "Pick-up: max mass ≤ 3,500 kg, seats and cargo area not in a single compartment (and height ≤ 2 m in the classification table)",
+    "value": "≤ 3,500 kg",
+    "source": "RGV Annex II (17)",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.ciclomotor",
+    "text": "Moped (two wheels): max design speed ≤ 45 km/h and engine ≤ 50 cm³ (combustion) or ≤ 4 kW (electric)",
+    "value": "45 km/h, 50 cm³ / 4 kW",
+    "source": "LSV Annex I.9",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "def.remolque-ligero",
+    "text": "Light trailer: maximum authorised mass not over 750 kg",
+    "value": "≤ 750 kg",
+    "source": "LSV Annex I.21",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": "v16.mandatory",
+    "text": "From 1 Jan 2026 the connected V-16 beacon is the only valid device to signal an immobilised vehicle; warning triangles are no longer valid for this",
+    "value": "since 2026-01-01",
+    "source": "RGV Annex XI (V-16); RGV art. 15 / Annex XII equipment",
+    "checked": "2026-12-11",
+    "note": "Annex XI describes the device; check the equipment article that makes it compulsory from 2026-01-01 before writing questions."
+  }
+]

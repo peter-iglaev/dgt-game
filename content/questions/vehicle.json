@@ -1,0 +1,82 @@
+[
+  {
+    "id": "veh-001", "topic": "vehicle", "status": "draft",
+    "q": "What is the difference between a lorry (camión) and a van (furgoneta)?",
+    "options": ["The van's cab is part of the body", "The van carries people only", "The lorry has more seats"], "answer": 0,
+    "explain": "Both carry goods with up to 9 seats. In a lorry the cab is separate from the body; in a van it is integrated into the body.",
+    "ru": "Оба везут груз (до 9 мест). У грузовика кабина отдельно от кузова, у фургона — встроена в кузов.",
+    "source": "LSV Annex I.18; RGV Annex II", "facts": ["def.camion-furgoneta"]
+  },
+  {
+    "id": "veh-002", "topic": "vehicle", "status": "draft",
+    "q": "How many seats may a turismo (car) have besides the driver's?",
+    "options": ["8 at most", "9 at most", "6 at most"], "answer": 0,
+    "explain": "A turismo carries people, has at least four wheels and at most eight seats besides the driver's.",
+    "ru": "Turismo — максимум 8 мест кроме водителя (то есть 9 всего).",
+    "source": "LSV Annex I.15", "facts": ["def.turismo"]
+  },
+  {
+    "id": "veh-003", "topic": "vehicle", "status": "draft",
+    "q": "A vehicle has 10 seats including the driver's and carries people. What is it?",
+    "options": ["A bus", "A car", "A mixed vehicle"], "answer": 0,
+    "explain": "A bus or coach has more than 9 seats including the driver's.",
+    "ru": "Больше 9 мест с водителем — это автобус.",
+    "source": "LSV Annex I.16", "facts": ["def.autobus"]
+  },
+  {
+    "id": "veh-004", "topic": "vehicle", "status": "draft",
+    "q": "What is a car-derived vehicle (derivado de turismo)?",
+    "options": ["A car-based goods vehicle, one row of seats", "A car with a trailer", "A car with more than 9 seats"], "answer": 0,
+    "explain": "It is a vehicle for services or goods, derived from a car whose body it keeps, with only one row of seats.",
+    "ru": "«Derivado de turismo» — грузовой/служебный вариант легковушки: кузов легкового, только один ряд сидений.",
+    "source": "RGV Annex II (30)", "facts": ["def.derivado"]
+  },
+  {
+    "id": "veh-005", "topic": "vehicle", "status": "draft",
+    "q": "What is an adaptable mixed vehicle (vehículo mixto adaptable) designed for?",
+    "options": ["Goods and/or people", "People only", "Goods only"], "answer": 0,
+    "explain": "It carries goods and people, at the same time or not, up to 9 including the driver; cargo space can be replaced by seats.",
+    "ru": "Vehículo mixto — для груза и/или людей (до 9 с водителем), можно добавить сиденья вместо груза.",
+    "source": "LSV Annex I.19", "facts": ["def.mixto"]
+  },
+  {
+    "id": "veh-006", "topic": "vehicle", "status": "draft",
+    "q": "What is the maximum speed of a car-derived vehicle (derivado de turismo) on an autovía?",
+    "options": ["120 km/h", "90 km/h", "100 km/h"], "answer": 0,
+    "explain": "Car-derived vehicles and adaptable mixed vehicles are in the same group as cars: 120 km/h on autopistas/autovías. Vans (furgonetas) are limited to 90 km/h.",
+    "ru": "Derivado de turismo и mixto — как легковые: 120 км/ч. А фургон (furgoneta) — 90 км/ч.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.car.motorway", "def.derivado"]
+  },
+  {
+    "id": "veh-007", "topic": "vehicle", "status": "draft",
+    "q": "What is the maximum authorised mass of a light trailer?",
+    "options": ["750 kg", "500 kg", "1,000 kg"], "answer": 0,
+    "explain": "A light trailer (remolque ligero) has a maximum authorised mass of no more than 750 kg.",
+    "ru": "Лёгкий прицеп — разрешённая максимальная масса не больше 750 кг.",
+    "source": "LSV Annex I.21", "facts": ["def.remolque-ligero"]
+  },
+  {
+    "id": "veh-008", "topic": "vehicle", "status": "draft",
+    "q": "A two-wheeler with a 50 cm³ engine and a design speed of 45 km/h is…",
+    "options": ["A moped", "A motorcycle", "A cycle"], "answer": 0,
+    "explain": "A two-wheel moped (ciclomotor) has a design speed of no more than 45 km/h and an engine of no more than 50 cm³ (or 4 kW if electric).",
+    "ru": "Мопед (ciclomotor): до 45 км/ч и до 50 см³ (или до 4 кВт у электрического).",
+    "source": "LSV Annex I.9", "facts": ["def.ciclomotor"]
+  },
+  {
+    "id": "veh-009", "topic": "vehicle", "status": "draft",
+    "q": "What is the maximum speed for a moped outside built-up areas?",
+    "options": ["45 km/h", "50 km/h", "70 km/h"], "answer": 0,
+    "explain": "Cycles, mopeds and light quadricycles have a maximum of 45 km/h outside built-up areas.",
+    "ru": "Мопеды, велосипеды и лёгкие квадрициклы вне города — максимум 45 км/ч.",
+    "source": "RGC art. 48.1.e", "facts": ["speed.moped.interurban"]
+  },
+  {
+    "id": "veh-010", "topic": "vehicle", "status": "draft",
+    "q": "What is the maximum mass of a pick-up?",
+    "options": ["3,500 kg", "2,500 kg", "4,250 kg"], "answer": 0,
+    "explain": "A pick-up has a maximum mass of no more than 3,500 kg, with seats and cargo area in separate compartments.",
+    "ru": "Пикап — максимальная масса не больше 3500 кг, кабина и грузовая зона раздельно.",
+    "source": "RGV Annex II (17)", "facts": ["def.pickup"]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "alc-001", "topic": "alcohol", "status": "draft",
+    "q": "What is the general alcohol limit in exhaled air?",
+    "options": ["0.25 mg/l", "0.15 mg/l", "0.50 mg/l"], "answer": 0,
+    "explain": "The general limit is 0.5 g/l in blood or 0.25 mg/l in exhaled air.",
+    "ru": "Общий лимит: 0,5 г/л в крови или 0,25 мг/л в выдыхаемом воздухе.",
+    "source": "RGC art. 20", "facts": ["alcohol.general"]
+  },
+  {
+    "id": "alc-002", "topic": "alcohol", "status": "draft",
+    "q": "You got your licence one year ago. What is your alcohol limit in blood?",
+    "options": ["0.3 g/l", "0.5 g/l", "0.0 g/l"], "answer": 0,
+    "explain": "During the first two years after getting the licence the limit is 0.3 g/l in blood (0.15 mg/l in air).",
+    "ru": "Первые 2 года после получения прав: 0,3 г/л в крови (0,15 мг/л в воздухе).",
+    "source": "RGC art. 20", "facts": ["alcohol.novice"]
+  },
+  {
+    "id": "alc-003", "topic": "alcohol", "status": "draft",
+    "q": "Does the alcohol limit also apply to people riding a bicycle?",
+    "options": ["Yes, the same 0.5 g/l", "No, it doesn't", "Only on motorways"], "answer": 0, "fixedOrder": true,
+    "explain": "The general limit of 0.5 g/l in blood (0.25 mg/l in air) applies to drivers of vehicles and of bicycles.",
+    "ru": "Да, велосипедисты тоже: 0,5 г/л в крови (0,25 мг/л в воздухе).",
+    "source": "RGC art. 20", "facts": ["alcohol.general"]
+  },
+  {
+    "id": "alc-004", "topic": "alcohol", "status": "draft",
+    "q": "A bus driver carries passengers (more than 9 seats). What is the alcohol limit in exhaled air?",
+    "options": ["0.15 mg/l", "0.25 mg/l", "0.10 mg/l"], "answer": 0,
+    "explain": "Drivers of passenger vehicles with more than 9 seats, goods vehicles over 3,500 kg and similar have a limit of 0.3 g/l blood or 0.15 mg/l air.",
+    "ru": "Водители автобусов и тяжёлых грузовиков: 0,3 г/л в крови или 0,15 мг/л в воздухе.",
+    "source": "RGC art. 20", "facts": ["alcohol.professional"]
+  }
+]

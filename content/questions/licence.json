@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lic-001", "topic": "licence", "status": "draft",
+    "q": "How many points does a driver with a new licence (under 3 years) start with?",
+    "options": ["8", "12", "15"], "answer": 0,
+    "explain": "The general credit is 12 points, but a licence held for 3 years or less starts with 8 points.",
+    "ru": "Обычно 12 баллов, но у новичка (права до 3 лет) — 8.",
+    "source": "LSV art. 63.2", "facts": ["points.novice", "points.initial"]
+  },
+  {
+    "id": "lic-002", "topic": "licence", "status": "draft",
+    "q": "What is the maximum number of points a driver can accumulate?",
+    "options": ["15", "12", "20"], "answer": 0,
+    "explain": "Drivers without sanctions get bonus points and can reach a maximum of 15.",
+    "ru": "Максимум — 15 баллов (за годы без нарушений).",
+    "source": "LSV art. 63.4", "facts": ["points.max"]
+  },
+  {
+    "id": "lic-003", "topic": "licence", "status": "draft",
+    "q": "How many points do you lose for driving while holding a mobile phone in your hand?",
+    "options": ["6", "3", "4"], "answer": 0,
+    "explain": "Using a mobile phone held in the hand while driving costs 6 points.",
+    "ru": "Телефон в руке за рулём — минус 6 баллов.",
+    "source": "LSV Annex II.8", "facts": ["points.phone-hand"]
+  },
+  {
+    "id": "lic-004", "topic": "licence", "status": "draft",
+    "q": "How many points do you lose for not stopping at a STOP sign?",
+    "options": ["4", "6", "2"], "answer": 0,
+    "explain": "Not respecting priority, STOP, give way or a red light costs 4 points.",
+    "ru": "Проезд STOP, «уступи дорогу» или красного — минус 4 балла.",
+    "source": "LSV Annex II.10", "facts": ["points.stop-redlight"]
+  },
+  {
+    "id": "lic-005", "topic": "licence", "status": "draft",
+    "q": "Overtaking a cyclist, what minimum side gap must you leave?",
+    "options": ["1.5 metres", "1 metre", "2 metres"], "answer": 0,
+    "explain": "You must leave at least 1.5 m when overtaking a cyclist. Not doing so, or endangering them, costs 6 points.",
+    "ru": "При обгоне велосипедиста — не меньше 1,5 м сбоку. Нарушение — минус 6 баллов.",
+    "source": "LSV Annex II.12", "facts": ["points.cyclist-gap"]
+  },
+  {
+    "id": "lic-006", "topic": "licence", "status": "draft",
+    "q": "How many points do you lose for not wearing the seat belt?",
+    "options": ["4", "3", "6"], "answer": 0,
+    "explain": "Not using, or misusing, the seat belt, child restraint or helmet costs 4 points.",
+    "ru": "Без ремня (или детского кресла, шлема) — минус 4 балла.",
+    "source": "LSV Annex II.15", "facts": ["points.seatbelt"]
+  },
+  {
+    "id": "lic-007", "topic": "licence", "status": "draft",
+    "q": "Speed limit 50 km/h. A radar measures you at 85 km/h. How many points do you lose?",
+    "options": ["4", "2", "6"], "answer": 0,
+    "explain": "With a 50 km/h limit: 71–80 km/h costs 2 points, 81–90 costs 4, 91 or more costs 6.",
+    "ru": "Лимит 50: 71–80 → 2 балла, 81–90 → 4, 91+ → 6.",
+    "source": "LSV Annex IV", "facts": ["points.speed-table"]
+  },
+  {
+    "id": "lic-008", "topic": "licence", "status": "draft",
+    "q": "How many points do you lose for reversing on an autovía?",
+    "options": ["4", "2", "None, only a fine"], "answer": 0,
+    "explain": "Reversing on autopistas and autovías costs 4 points.",
+    "ru": "Задний ход на автомагистрали — минус 4 балла.",
+    "source": "LSV Annex II.18", "facts": ["points.reverse-motorway"]
+  },
+  {
+    "id": "lic-009", "topic": "licence", "status": "draft",
+    "q": "Driving with earphones connected to a music player costs…",
+    "options": ["3 points", "6 points", "No points"], "answer": 0,
+    "explain": "Driving with earphones or headphones connected to sound devices costs 3 points.",
+    "ru": "Наушники с музыкой за рулём — минус 3 балла.",
+    "source": "LSV Annex II.20", "facts": ["points.headphones"]
+  }
+]

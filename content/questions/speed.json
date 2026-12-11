@@ -1,0 +1,115 @@
+[
+  {
+    "id": "spd-001", "topic": "speed", "status": "draft",
+    "q": "What is the maximum speed for a car on an autovía, unless signs say otherwise?",
+    "options": ["120 km/h", "100 km/h", "130 km/h"], "answer": 0,
+    "explain": "Cars, motorcycles and similar vehicles may drive at up to 120 km/h on autopistas and autovías.",
+    "ru": "Легковой автомобиль на autovía/autopista — максимум 120 км/ч, если знаки не говорят иное.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.car.motorway"]
+  },
+  {
+    "id": "spd-002", "topic": "speed", "status": "draft",
+    "q": "What is the generic maximum speed for a car on a conventional road?",
+    "options": ["90 km/h", "100 km/h", "80 km/h"], "answer": 0,
+    "explain": "On conventional roads the limit for cars is 90 km/h. The road owner may raise it to 100 km/h only where the two directions are physically separated and it is signed.",
+    "ru": "Обычная дорога (convencional) — 90 км/ч для легковых. 100 км/ч только при физическом разделении направлений и со знаком.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.car.conventional", "speed.car.conventional.separated"]
+  },
+  {
+    "id": "spd-003", "topic": "speed", "status": "draft",
+    "q": "A van (furgoneta) of 3,000 kg drives on an autopista. What is its maximum speed?",
+    "options": ["90 km/h", "120 km/h", "100 km/h"], "answer": 0,
+    "explain": "Vans (furgones/furgonetas) are in the same group as lorries: 90 km/h on autopistas and autovías, whatever their mass.",
+    "ru": "Фургон (furgoneta) — в одной группе с грузовиками: 90 км/ч на автомагистрали, даже если он лёгкий.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.truck.motorway"]
+  },
+  {
+    "id": "spd-004", "topic": "speed", "status": "draft",
+    "q": "A car towing a trailer drives on an autovía. What is its maximum speed?",
+    "options": ["90 km/h", "100 km/h", "120 km/h"], "answer": 0,
+    "explain": "Vehicles towing a trailer are in the lorry group: 90 km/h on autopistas and autovías, 80 km/h on conventional roads.",
+    "ru": "Автомобиль с прицепом — 90 км/ч на автомагистрали и 80 км/ч на обычной дороге.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.truck.motorway", "speed.truck.conventional"]
+  },
+  {
+    "id": "spd-005", "topic": "speed", "status": "draft",
+    "q": "What is the maximum speed for a bus on a conventional road?",
+    "options": ["90 km/h", "80 km/h", "100 km/h"], "answer": 0,
+    "explain": "Buses may drive at 100 km/h on autopistas/autovías and 90 km/h on conventional roads.",
+    "ru": "Автобус: 100 км/ч на автомагистрали, 90 км/ч на обычной дороге.",
+    "source": "RGC art. 48.1.a", "facts": ["speed.bus.conventional", "speed.bus.motorway"]
+  },
+  {
+    "id": "spd-006", "topic": "speed", "status": "draft",
+    "q": "To overtake on a conventional road, may you exceed the speed limit by 20 km/h?",
+    "options": ["No, never", "Yes, if no one is coming", "Yes, only cars and motorcycles"], "answer": 0, "fixedOrder": true,
+    "explain": "The rule that allowed +20 km/h when overtaking was repealed. You must respect the speed limit while overtaking.",
+    "ru": "Старое правило «+20 км/ч при обгоне» отменено. Превышать лимит при обгоне нельзя.",
+    "source": "RGC art. 51 (repealed)", "facts": ["speed.overtaking.no-extra"]
+  },
+  {
+    "id": "spd-007", "topic": "speed", "status": "draft",
+    "q": "What is the minimum speed for a car on an autopista, with no signs?",
+    "options": ["60 km/h", "50 km/h", "There is none"], "answer": 0,
+    "explain": "Motor vehicles may not drive below 60 km/h on autopistas and autovías without a justified reason.",
+    "ru": "Минимальная скорость на автомагистрали — 60 км/ч (если нет уважительной причины).",
+    "source": "RGC art. 49.1", "facts": ["speed.min.motorway"]
+  },
+  {
+    "id": "spd-008", "topic": "speed", "status": "draft",
+    "q": "In a town, what is the generic speed limit on a street with one lane in each direction?",
+    "options": ["30 km/h", "50 km/h", "20 km/h"], "answer": 0,
+    "explain": "Urban limits: 20 km/h where road and pavement are on one level, 30 km/h with one lane per direction, 50 km/h with two or more lanes per direction.",
+    "ru": "В городе: 20 — единый уровень дороги и тротуара, 30 — одна полоса в каждую сторону, 50 — две и больше.",
+    "source": "RGC art. 50.1", "facts": ["speed.urban.one-lane"]
+  },
+  {
+    "id": "spd-009", "topic": "speed", "status": "draft",
+    "q": "In a town, the street has two lanes in your direction. What is the generic limit?",
+    "options": ["50 km/h", "30 km/h", "40 km/h"], "answer": 0,
+    "explain": "With two or more lanes per direction the generic urban limit is 50 km/h. Reserved lanes (bus, etc.) do not count.",
+    "ru": "Две и более полос в одну сторону — 50 км/ч. Выделенные полосы (автобус и т.п.) не считаются.",
+    "source": "RGC art. 50.1.c", "facts": ["speed.urban.two-lanes"]
+  },
+  {
+    "id": "spd-010", "topic": "speed", "status": "draft",
+    "q": "What is the generic limit on a street where the road and pavement are on the same level?",
+    "options": ["20 km/h", "30 km/h", "10 km/h"], "answer": 0,
+    "explain": "On streets with a single platform for road and pavement the generic limit is 20 km/h.",
+    "ru": "Улица, где дорога и тротуар на одном уровне (plataforma única) — 20 км/ч.",
+    "source": "RGC art. 50.1.a", "facts": ["speed.urban.single-platform"]
+  },
+  {
+    "id": "spd-011", "topic": "speed", "status": "draft",
+    "q": "What is the generic speed limit in a travesía (a road crossing a town)?",
+    "options": ["50 km/h", "30 km/h", "70 km/h"], "answer": 0,
+    "explain": "The generic limit in travesías is 50 km/h for all vehicles; the town can lower it with signs.",
+    "ru": "Travesía (участок трассы через населённый пункт) — 50 км/ч для всех.",
+    "source": "RGC art. 50.5", "facts": ["speed.travesia"]
+  },
+  {
+    "id": "spd-012", "topic": "speed", "status": "draft",
+    "q": "What is the maximum speed on an unpaved road?",
+    "options": ["30 km/h", "40 km/h", "50 km/h"], "answer": 0,
+    "explain": "On unpaved roads the maximum speed is 30 km/h.",
+    "ru": "Грунтовая (непокрытая) дорога — максимум 30 км/ч.",
+    "source": "RGC art. 48.1.f", "facts": ["speed.unpaved"]
+  },
+  {
+    "id": "spd-013", "topic": "speed", "status": "draft",
+    "q": "What is the generic limit on an autovía that runs inside a built-up area?",
+    "options": ["80 km/h", "100 km/h", "50 km/h"], "answer": 0,
+    "explain": "Autopistas and autovías inside built-up areas have a generic limit of 80 km/h, unless signs allow more.",
+    "ru": "Автомагистраль внутри населённого пункта — 80 км/ч, если знаки не разрешают больше.",
+    "source": "RGC art. 50.6", "facts": ["speed.urban.motorway"]
+  },
+  {
+    "id": "spd-014", "topic": "speed", "status": "draft",
+    "q": "Is the speed shown on this blue square sign a legal limit?",
+    "options": ["No, it is advice", "Yes, a maximum", "Yes, a minimum"], "answer": 0, "fixedOrder": true,
+    "image": { "type": "sign", "code": "S-7" },
+    "explain": "S-7 shows an advised maximum speed: a recommendation, not a legal limit. The red circle R-301 is the legal maximum.",
+    "ru": "Синий квадрат с числом — рекомендуемая скорость, а не ограничение. Ограничение — красный круг.",
+    "source": "RGC Annex I (RD 2025) S-7", "facts": []
+  }
+]

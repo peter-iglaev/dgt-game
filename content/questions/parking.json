@@ -1,0 +1,61 @@
+[
+  {
+    "id": "prk-001",
+    "topic": "parking",
+    "status": "draft",
+    "q": "What is a 'parada' (stop)?",
+    "options": [
+      "Under 2 minutes, driver stays",
+      "Under 5 minutes, any driver",
+      "Any stop at a red light"
+    ],
+    "answer": 0,
+    "explain": "A 'parada' is immobilising the vehicle for less than two minutes without the driver leaving it. Longer, or leaving the vehicle, is parking (estacionamiento).",
+    "ru": "Parada — остановка меньше 2 минут, водитель не уходит. Иначе это стоянка (estacionamiento).",
+    "source": "LSV Annex I.81",
+    "facts": [
+      "def.parada"
+    ]
+  },
+  {
+    "id": "prk-002",
+    "topic": "parking",
+    "status": "draft",
+    "q": "You see this sign (one red diagonal). May you stop briefly to let a passenger out?",
+    "options": [
+      "Yes, it bans parking only",
+      "No, it bans stopping too",
+      "Only with hazard lights on"
+    ],
+    "answer": 0,
+    "fixedOrder": true,
+    "image": {
+      "type": "sign",
+      "code": "R-308"
+    },
+    "explain": "R-308 prohibits parking on that side, but not stopping. R-307 (red X) prohibits both.",
+    "ru": "Одна красная полоса (R-308) — стоянка запрещена, остановка можно. Красный крест (R-307) — запрещено и то и другое.",
+    "source": "RGC Annex I (RD 2025) R-308",
+    "facts": []
+  },
+  {
+    "id": "prk-003",
+    "topic": "parking",
+    "status": "draft",
+    "q": "Where does the prohibition of this sign end if nothing else is shown?",
+    "options": [
+      "At the next junction",
+      "After 100 metres",
+      "At the next traffic light"
+    ],
+    "answer": 0,
+    "explain": "Unless indicated otherwise, the prohibition starts at the sign and ends at the next junction in your direction.",
+    "ru": "Если не указано иное — запрет действует от знака до ближайшего перекрёстка.",
+    "image": {
+      "type": "sign",
+      "code": "R-307"
+    },
+    "source": "RGC Annex I (RD 2025) R-307",
+    "facts": []
+  }
+]

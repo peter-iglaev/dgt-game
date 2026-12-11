@@ -8,10 +8,10 @@ Format: `- [x] item — commit/notes`. Newest log entries at the top of the Log.
 - [x] P0 Plan, PROGRESS, AGENTS handoff rules
 - [x] P0b Game concept "DGT Rush" approved by owner (2026-12-11) — see PLAN.md §2
 - [x] Legal sources downloaded to `sources/` (BOE consolidated texts + 2025 sign catalogue)
-- [ ] P1 App skeleton: menus, storage, SRS engine, mobile test harness
-- [ ] P2 Content: schema + validator + facts.json + official sign images + first questions
-- [ ] P3 Game core: road, lanes, swipe/brake, answer gates, fuel, score/combo, review
-- [ ] P4 Live rules: speed/radar, STOP, lights, pedestrians, licence points
+- [x] P1 App skeleton: menus, storage, SRS engine, mobile test harness (Playwright 360/390/430)
+- [~] P2 Content: validator ✓, facts.json (45) ✓, 375 official sign images ✓, 47 draft questions + 82 generated sign questions. TODO: more questions
+- [x] P3 Game core: road, lanes, swipe/brake, answer gates, rush, fuel, score/combo, review screen
+- [~] P4 Live rules: radar (Annex IV), STOP, lights, pedestrians, points — first version in `src/game/Game.ts`; needs playtesting
 - [ ] P5 Stages + Boss exam
 - [ ] P6 Vercel deploy + Supabase auth/sync
 - [ ] P7 Content: all 13 topics, ≥ 400 verified questions
@@ -34,6 +34,8 @@ Snapshot 2026-12-10 (from Pi Pocket tracker of DentroTest "Mi progreso", stats o
 Content priority: Signs → Vehicle types → Use of roads → Speed → Maneuvers → Maintenance → rest.
 
 ## Log
+
+- 2026-12-11 — First playable DGT Rush: canvas game (src/game), 3 stages, boss exam, results review. Official sign images extracted from BOE-A-2025-12199. Annex IV speed sanctions unit-tested.
 
 - 2026-12-11 — Owner rejected a plain quiz; approved arcade concept "DGT Rush" (lanes = answers, licence points = lives). Downloaded BOE sources; RGC/LSV/RGV consolidated to 26 Jun 2026.
 

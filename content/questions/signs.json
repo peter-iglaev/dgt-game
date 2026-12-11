@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sgn-001", "topic": "signs", "status": "draft",
+    "q": "Besides turning left, what else does this sign prohibit?",
+    "options": ["U-turns", "Overtaking", "Parking"], "answer": 0,
+    "image": { "type": "sign", "code": "R-303" },
+    "explain": "R-303 prohibits turning left and also prohibits changing direction (U-turns).",
+    "ru": "Знак «поворот налево запрещён» запрещает и разворот.",
+    "source": "RGC Annex I (RD 2025) R-303", "facts": []
+  },
+  {
+    "id": "sgn-002", "topic": "signs", "status": "draft",
+    "q": "What is the maximum speed in a zone with this sign?",
+    "options": ["20 km/h", "10 km/h", "30 km/h"], "answer": 0,
+    "image": { "type": "sign", "code": "S-47" },
+    "explain": "In a coexistence zone (S-47) the maximum speed is 20 km/h; the road is shared and pedestrians have priority.",
+    "ru": "Зона совместного движения (S-47): максимум 20 км/ч, пешеходы имеют приоритет.",
+    "source": "RGC Annex I (RD 2025) S-47", "facts": ["zone.s47"]
+  },
+  {
+    "id": "sgn-003", "topic": "signs", "status": "draft",
+    "q": "What is the maximum speed in a zone with this sign?",
+    "options": ["10 km/h", "20 km/h", "30 km/h"], "answer": 0,
+    "image": { "type": "sign", "code": "S-28" },
+    "explain": "In a residential play zone (S-28) vehicles may drive at 10 km/h at most and must give priority to pedestrians.",
+    "ru": "Жилая зона для игр (S-28): максимум 10 км/ч, приоритет у пешеходов.",
+    "source": "RGC Annex I (RD 2025) S-28", "facts": ["zone.s28"]
+  },
+  {
+    "id": "sgn-004", "topic": "signs", "status": "draft",
+    "q": "Which lorries does this sign stop from overtaking?",
+    "options": ["Over 3,500 kg", "All lorries", "Over 7,500 kg"], "answer": 0,
+    "image": { "type": "sign", "code": "R-306" },
+    "explain": "R-306 prohibits lorries with a maximum authorised mass over 3,500 kg from overtaking motor vehicles, even without entering the oncoming lane.",
+    "ru": "R-306: запрет обгона для грузовиков тяжелее 3500 кг.",
+    "source": "RGC Annex I (RD 2025) R-306", "facts": []
+  },
+  {
+    "id": "sgn-005", "topic": "signs", "status": "draft",
+    "q": "At this sign, what must you do?",
+    "options": ["Stop and give way", "Slow down only", "Stop only if cars come"], "answer": 0,
+    "image": { "type": "sign", "code": "R-2" },
+    "explain": "STOP: you must always stop at the stop line (or just before the junction) and give way to vehicles on the road you approach.",
+    "ru": "STOP — всегда полная остановка у стоп-линии и уступить дорогу.",
+    "source": "RGC Annex I (RD 2025) R-2", "facts": []
+  },
+  {
+    "id": "sgn-006", "topic": "signs", "status": "draft",
+    "q": "At a narrow section you see this sign. What does it mean?",
+    "options": ["Give way to oncoming traffic", "You have priority", "Two-way traffic ahead"], "answer": 0,
+    "image": { "type": "sign", "code": "R-5" },
+    "explain": "R-5: do not enter the narrow section unless you can cross it without making oncoming vehicles stop. The blue sign R-6 gives you priority instead.",
+    "ru": "Красный круг со стрелками (R-5) — уступи встречным. Синий квадрат (R-6) — приоритет у тебя.",
+    "source": "RGC Annex I (RD 2025) R-5", "facts": []
+  },
+  {
+    "id": "sgn-007", "topic": "signs", "status": "draft",
+    "q": "What does this sign mean?",
+    "options": ["Give way to the right", "You have priority", "Roundabout ahead"], "answer": 0,
+    "image": { "type": "sign", "code": "P-2" },
+    "explain": "P-2 warns of a junction where the general rule applies: give way to vehicles coming from your right.",
+    "ru": "Треугольник с крестом X (P-2) — перекрёсток равнозначный: помеха справа.",
+    "source": "RGC Annex I (RD 2025) P-2", "facts": []
+  }
+]
